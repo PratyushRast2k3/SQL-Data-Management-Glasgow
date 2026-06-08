@@ -1,6 +1,4 @@
-# SQL-Data-Management-Glasgow
-3NF schema design · Window functions · CTEs · GDPR compliance · MySQL | MSc Business Analytics, University of Glasgow
-# SQL-Data-Management-Glasgow
+
 
 **MGT5492 Data Management · University of Glasgow · MSc Business Analytics 2025–26**
 
